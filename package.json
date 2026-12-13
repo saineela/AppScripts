@@ -1,18 +1,19 @@
 {
   "name": "appscripts",
-  "version": "1.0.0",
+  "version": "1.1.0",
+  "private": false,
   "type": "module",
   "exports": {
     "./*": {
-      "types": "./dist/*.d.ts",
-      "default": "./dist/*.js"
+      "types": "./packages/portal-scripts/dist/*.d.ts",
+      "default": "./packages/portal-scripts/dist/*.js"
     }
   },
   "files": [
-    "dist"
+    "packages/portal-scripts/dist"
   ],
   "scripts": {
-    "build": "tsc -p . && node fix-imports.mjs"
+    "build": "tsc -p packages/portal-scripts && node packages/portal-scripts/fix-imports.mjs"
   },
   "devDependencies": {
     "typescript": "^5.9.2"

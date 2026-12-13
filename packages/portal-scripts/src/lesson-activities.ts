@@ -279,4 +279,3 @@ export function moduleActivityIds(moduleId: string): string[] {
     ?.lessons.flatMap((l) => activityForLesson(l.id)?.id ?? []) ?? []
 }
 
-export type { ActivityDef, OrderActivity, MatchActivity, ClassifyActivity, SpotActivity }

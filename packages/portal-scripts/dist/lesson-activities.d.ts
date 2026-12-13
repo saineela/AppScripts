@@ -1,4 +1,4 @@
-import type { ActivityDef, OrderActivity, MatchActivity, ClassifyActivity, SpotActivity } from './activities.js';
+import type { OrderActivity, MatchActivity, ClassifyActivity, SpotActivity } from './activities.js';
 /**
  * Lesson activities — one manipulable mini-task per read lesson.
  * Kept separate from curriculum.ts so the lesson bodies stay clean; joined
@@ -35,4 +35,3 @@ export declare function lessonRequirements(state: LessonWorkState): LessonRequir
 export declare function lessonWorkComplete(state: LessonWorkState): boolean;
 /** Completing every activity in a module earns the module's activity credit */
 export declare function moduleActivityIds(moduleId: string): string[];
-export type { ActivityDef, OrderActivity, MatchActivity, ClassifyActivity, SpotActivity };
