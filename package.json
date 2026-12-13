@@ -3,19 +3,14 @@
   "version": "1.1.0",
   "private": false,
   "type": "module",
+  "description": "npm entry for the webmaster package in this repository",
   "exports": {
     "./*": {
-      "types": "./packages/portal-scripts/dist/*.d.ts",
-      "default": "./packages/portal-scripts/dist/*.js"
+      "types": "./webmaster/packages/portal-scripts/dist/*.d.ts",
+      "default": "./webmaster/packages/portal-scripts/dist/*.js"
     }
   },
   "files": [
-    "packages/portal-scripts/dist"
-  ],
-  "scripts": {
-    "build": "tsc -p packages/portal-scripts && node packages/portal-scripts/fix-imports.mjs"
-  },
-  "devDependencies": {
-    "typescript": "^5.9.2"
-  }
+    "webmaster/packages/portal-scripts/dist"
+  ]
 }
