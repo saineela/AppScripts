@@ -1,5 +1,5 @@
-import { levelInfo } from './xp';
-import { TOTAL_LESSONS } from './curriculum';
+import { levelInfo } from './xp.js';
+import { TOTAL_LESSONS } from './curriculum.js';
 /** How many XP each kind of achievement is worth */
 export const XP_REWARDS = {
     lesson: 50,

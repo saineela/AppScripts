@@ -1,4 +1,4 @@
-import { type BadgeId } from './xp';
+import { type BadgeId } from './xp.js';
 /** How many XP each kind of achievement is worth */
 export declare const XP_REWARDS: {
     readonly lesson: 50;

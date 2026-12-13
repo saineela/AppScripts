@@ -8,5 +8,10 @@
       "default": "./dist/*.js"
     }
   },
-  "files": ["dist"]
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p . && node fix-imports.mjs"
+  }
 }

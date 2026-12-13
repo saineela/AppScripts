@@ -1,4 +1,4 @@
-import type { BadgeId } from './xp';
+import type { BadgeId } from './xp.js';
 /**
  * Red Team Arena engine.
  *

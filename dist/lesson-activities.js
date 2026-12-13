@@ -1,4 +1,4 @@
-import { MODULES } from './curriculum';
+import { MODULES } from './curriculum.js';
 const ACTIVITIES = [
     // ------------------------------------------------------------------
     // Module 1 — AI Foundations

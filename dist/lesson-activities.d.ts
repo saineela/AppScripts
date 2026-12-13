@@ -1,4 +1,4 @@
-import type { ActivityDef, OrderActivity, MatchActivity, ClassifyActivity, SpotActivity } from './activities';
+import type { ActivityDef, OrderActivity, MatchActivity, ClassifyActivity, SpotActivity } from './activities.js';
 /**
  * Lesson activities — one manipulable mini-task per read lesson.
  * Kept separate from curriculum.ts so the lesson bodies stay clean; joined
